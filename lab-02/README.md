@@ -2,7 +2,8 @@
 
 **Тема:** Об'єктно-реляційне відображення, індексація та тригери PostgreSQL.  
 **Варіант:** 19 — індекси B-tree, BRIN; тригер BEFORE INSERT, DELETE.  
-**Виконав:** Ткач Дімітрій, група КВ-41.
+**Виконав:** Ткач Дімітрій, група КВ-41.  
+**Звіт:** [Google Docs](https://docs.google.com/document/d/1MGHUNtz9UfJuLCEBy6OXFerauZTh3Z3KjpLzTXwIbwY/edit?usp=sharing), PDF — [report/LAB2.DB.TKACH.pdf](report/LAB2.DB.TKACH.pdf).
 
 ## Завдання
 
